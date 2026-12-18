@@ -152,7 +152,7 @@ Particularly interested in:
 
 ### Let's build something worth relying on.
 
-[**LinkedIn**](https://www.linkedin.com/in/sebastian-p-5491b2435) &nbsp;·&nbsp; [**GitHub**](https://github.com/sebi-d-ro) &nbsp;·&nbsp; [**sebastiandev852@gmail.com**](mailto:sebastiandev852@gmail.com)
+[**LinkedIn**](https://www.linkedin.com/in/sebastian-p-5491b2435) &nbsp;·&nbsp; [**GitHub**](https://github.com/sebi-d-ro) &nbsp;·&nbsp; [**Email**](mailto:sebastiandev852@gmail.com)
 
 <sub>Made for clarity, built for production.</sub>
 
