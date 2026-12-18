@@ -92,25 +92,25 @@ My work spans **enterprise customer experience, digital healthcare, cloud ML inf
 
 *A selection of professional engineering work. Employer-owned systems and proprietary code are not presented as public personal projects.*
 
-### 01 / [Parloa](https://www.parloa.com/) — Enterprise Agentic AI
+### 01 / Enterprise Agentic AI
 
 - Engineering enterprise-grade conversational AI workflows with an emphasis on **agent reliability, controlled execution, and customer experience**.
 - Working on **evaluation and observability** for interaction quality, tool behavior, and production outcomes.
 - Applying **LLM telemetry and model-routing patterns** to improve the maintainability and operational visibility of AI services.
 
-### 02 / [Doctolib](https://www.doctolib.com/) — Healthcare AI
+### 02 / Healthcare AI
 
 - Developed patient-assistant capabilities involving **Llama 3.1 8B**, model comparison, and task-specific fine-tuning.
 - Designed **hybrid retrieval** combining semantic search, keyword search, knowledge graphs, reranking, and maximal marginal relevance (MMR).
 - Integrated **privacy-aware guardrails and role-based access control** into sensitive assistant workflows.
 - Built **speech-to-text/text-to-speech pipelines** and AI-assisted structured consultation summarization.
 
-### 03 / [Amazon · SageMaker](https://aws.amazon.com/sagemaker/ai/) — Cloud Machine Learning
+### 03 / Cloud Machine Learning
 
 - Contributed to machine-learning engineering workflows in the **Amazon SageMaker** ecosystem.
 - Worked across **model development, evaluation, and deployment-readiness**, with attention to reproducibility and operational rigor.
 
-### 04 / [eMAG](https://about.emag.ro/en/grup-emag-2/) — E-commerce Intelligence
+### 04 / E-commerce Intelligence
 
 - Applied machine learning to **product discovery, ranking, recommendation, and e-commerce analytics**.
 - Connected **data preparation, experimentation, and model evaluation** with customer-facing product decisions.
