@@ -1,5 +1,5 @@
 <!--
-  GitHub profile README for Sebastian Darius
+  GitHub profile README for Sebastian
   Publish as README.md in the public repository: sebi-d-ro/sebi-d-ro
 -->
 
@@ -7,7 +7,7 @@
 
 ### ENGINEERING INTELLIGENCE INTO REAL PRODUCTS
 
-# Sebastian Darius
+# Sebastian 
 
 **Staff AI/ML Engineer &nbsp;·&nbsp; Agentic AI &nbsp;·&nbsp; Production ML**
 
